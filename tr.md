@@ -65,7 +65,8 @@ Hizmeti kullanırken şunları yapmamayı kabul edersiniz:
 ## 7. Moderasyon ve yaptırımlar
 
 - Sohbette küfür, telefon, e-posta, dış bağlantı ve dolandırıcılık kalıplarını gizleyen veya engelleyen otomatik filtreler kullanabiliriz.
-- Sohbet mesajlarını şikâyet edebilir, oyuncuları engelleyebilirsiniz (en fazla 200 oyuncu). Aynı oyuncuyu 3 farklı oyuncu şikâyet ederse oyuncu otomatik olarak 1 saat susturulur ve şikâyetler ekibimizin incelemesine düşer. Şikâyet edilen mesajlar inceleme bitene kadar saklanır. İleride gönüllü oyuncu moderatörler de mesaj silme ve kısa süreli susturma yetkisi alabilir.
+- Sohbet mesajlarını ve size gelen özel mesajları şikâyet edebilir, oyuncuları engelleyebilirsiniz (en fazla 200 oyuncu). Aynı oyuncuyu 3 farklı oyuncu şikâyet ederse oyuncu otomatik olarak 1 saat susturulur ve şikâyetler incelemeye düşer. Şikâyet edilen mesajlar inceleme bitene kadar saklanır.
+- **Gönüllü oyuncu moderatörler** sohbet şikâyetlerini inceleyebilir, mesaj silebilir ve gerekçe yazarak 1 saat, 24 saat veya 3 gün susturma uygulayabilir. Daha uzun ve kalıcı yaptırımları yalnızca ekibimiz verir. Moderatör ve yönetici rolleri oyunda hiçbir avantaj sağlamaz ve her işlemleri kayıt altına alınır.
 - Sohbet ihlallerinde kademeli yaptırım uygulanır: uyarı, 1 saat, 24 saat, 3 gün, 7 gün, 30 gün ve kalıcı sohbet yasağı.
 - Hile, hata istismarı, hesap ticareti, dolandırıcılık veya ağır ihlallerde ekibimiz, kademe beklemeden; haksız kazanılan kaynak ve eşyaları geri alma, ilerlemeyi geri sarma, sıralama ve etkinlik ödüllerinden çıkarma, geçici veya kalıcı hesap uzaklaştırması uygulayabilir.
 - Her yaptırımın nedeni size oyun içi posta ile bildirilir. Yaptırıma oyun içi destekten "Diğer" konusuyla itiraz edebilirsiniz.

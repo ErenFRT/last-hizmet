@@ -65,7 +65,8 @@ Allianzränge (R1–R5), Allianzverwaltung und Kämpfe zwischen Spielern sind Te
 ## 7. Moderation und Sanktionen
 
 - Wir können im Chat automatische Filter einsetzen, die Schimpfwörter, Telefonnummern, E-Mail-Adressen, externe Links und Betrugsmuster ausblenden oder blockieren.
-- Sie können Chatnachrichten melden und Spieler blockieren (bis zu 200). Melden 3 verschiedene Spieler denselben Spieler, wird dieser automatisch 1 Stunde stummgeschaltet und die Meldungen gehen zur Prüfung an unser Team. Gemeldete Nachrichten werden bis zum Abschluss der Prüfung aufbewahrt. Künftig können auch ehrenamtliche Spieler-Moderatoren Nachrichten löschen und kurze Stummschaltungen vergeben.
+- Sie können Chatnachrichten und an Sie gerichtete Privatnachrichten melden und Spieler blockieren (bis zu 200). Melden 3 verschiedene Spieler denselben Spieler, wird dieser automatisch 1 Stunde stummgeschaltet und die Meldungen werden geprüft. Gemeldete Nachrichten werden bis zum Abschluss der Prüfung aufbewahrt.
+- **Ehrenamtliche Spieler-Moderatoren** können Chat-Meldungen prüfen, Nachrichten löschen und mit schriftlicher Begründung für 1 Stunde, 24 Stunden oder 3 Tage stummschalten. Längere und dauerhafte Sanktionen verhängt nur unser Team. Moderator- und Administratorrollen bringen im Spiel keinen Vorteil, und alle ihre Aktionen werden protokolliert.
 - Chat-Verstöße werden stufenweise sanktioniert: Verwarnung, dann Chat-Sperre für 1 Stunde, 24 Stunden, 3 Tage, 7 Tage, 30 Tage und dauerhaft.
 - Bei Cheats, Ausnutzung von Fehlern, Kontohandel, Betrug oder schweren Verstößen kann unser Team ohne Stufenfolge unrechtmäßig erlangte Ressourcen und Gegenstände entfernen, Fortschritt zurücksetzen, Sie von Ranglisten- und Eventbelohnungen ausschließen oder Ihr Konto vorübergehend sperren oder dauerhaft schließen.
 - Der Grund jeder Sanktion wird Ihnen per Spielpost mitgeteilt. Sie können über den Support im Spiel mit dem Thema „Sonstiges“ Einspruch einlegen.

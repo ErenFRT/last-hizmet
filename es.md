@@ -65,7 +65,8 @@ Los rangos de alianza (R1–R5), la gestión de alianzas y las batallas entre ju
 ## 7. Moderación y sanciones
 
 - Podemos usar en el chat filtros automáticos que ocultan o bloquean palabrotas, teléfonos, correos, enlaces externos y patrones de estafa.
-- Puedes denunciar mensajes del chat y bloquear jugadores (hasta 200). Si 3 jugadores distintos denuncian al mismo jugador, este queda silenciado automáticamente 1 hora y las denuncias pasan a revisión de nuestro equipo. Los mensajes denunciados se guardan hasta que termine la revisión. En el futuro, moderadores voluntarios que son jugadores también podrán borrar mensajes y aplicar silencios breves.
+- Puedes denunciar mensajes del chat y los mensajes privados que recibas, y bloquear jugadores (hasta 200). Si 3 jugadores distintos denuncian al mismo jugador, este queda silenciado automáticamente 1 hora y las denuncias pasan a revisión. Los mensajes denunciados se guardan hasta que termine la revisión.
+- Los **moderadores voluntarios, que son jugadores**, pueden revisar denuncias del chat, borrar mensajes y, indicando el motivo, silenciar durante 1 hora, 24 horas o 3 días. Solo nuestro equipo aplica sanciones más largas o permanentes. Los roles de moderador y administrador no dan ninguna ventaja en el juego y todas sus acciones quedan registradas.
 - Las infracciones de chat se sancionan por escalones: advertencia y prohibición de chat de 1 hora, 24 horas, 3 días, 7 días, 30 días y permanente.
 - En casos de trampas, uso de errores, comercio de cuentas, fraude o infracciones graves, nuestro equipo puede, sin seguir los escalones, retirar recursos y objetos obtenidos injustamente, revertir el progreso, excluirte de recompensas de clasificaciones y eventos, o suspender o cerrar definitivamente tu cuenta.
 - El motivo de cada sanción se te envía por el correo del juego. Puedes recurrirla en el soporte del juego con el tema «Otros».

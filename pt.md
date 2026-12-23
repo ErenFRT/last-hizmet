@@ -65,7 +65,8 @@ Cargos de aliança (R1–R5), gestão de alianças e batalhas entre jogadores fa
 ## 7. Moderação e punições
 
 - Podemos usar no chat filtros automáticos que ocultam ou bloqueiam palavrões, telefones, e-mails, links externos e padrões de golpe.
-- Você pode denunciar mensagens do chat e bloquear jogadores (até 200). Se 3 jogadores diferentes denunciarem o mesmo jogador, ele é silenciado automaticamente por 1 hora e as denúncias vão para análise da nossa equipe. Mensagens denunciadas ficam guardadas até o fim da análise. No futuro, moderadores voluntários que são jogadores também poderão apagar mensagens e aplicar silenciamentos curtos.
+- Você pode denunciar mensagens do chat e mensagens privadas que receber, e bloquear jogadores (até 200). Se 3 jogadores diferentes denunciarem o mesmo jogador, ele é silenciado automaticamente por 1 hora e as denúncias vão para análise. Mensagens denunciadas ficam guardadas até o fim da análise.
+- **Moderadores voluntários, que são jogadores**, podem analisar denúncias do chat, apagar mensagens e, informando o motivo, silenciar por 1 hora, 24 horas ou 3 dias. Somente nossa equipe aplica punições mais longas ou permanentes. Os papéis de moderador e administrador não dão nenhuma vantagem no jogo e todas as suas ações são registradas.
 - Violações no chat são punidas em etapas: advertência e depois proibição de chat por 1 hora, 24 horas, 3 dias, 7 dias, 30 dias e permanente.
 - Em casos de trapaça, exploração de bugs, comércio de contas, fraude ou violações graves, nossa equipe pode, sem seguir as etapas, retirar recursos e itens obtidos de forma indevida, reverter o progresso, excluir você de recompensas de rankings e eventos, ou suspender ou banir permanentemente sua conta.
 - O motivo de cada punição é enviado a você pelo correio do jogo. Você pode recorrer pelo suporte do jogo no assunto "Outros".

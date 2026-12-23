@@ -65,7 +65,8 @@ Alliance ranks (R1–R5), alliance management and battles between players are pa
 ## 7. Moderation and sanctions
 
 - We may use automatic filters in chat that hide or block profanity, phone numbers, email addresses, external links and scam patterns.
-- You can report chat messages and block players (up to 200). If 3 different players report the same player, that player is automatically muted for 1 hour and the reports go to our team for review. Reported messages are kept until the review is finished. In the future, volunteer player moderators may also be able to delete messages and give short mutes.
+- You can report chat messages and private messages you receive, and block players (up to 200). If 3 different players report the same player, that player is automatically muted for 1 hour and the reports go to review. Reported messages are kept until the review is finished.
+- **Volunteer player moderators** can review chat reports, delete messages and, with a written reason, mute players for 1 hour, 24 hours or 3 days. Only our team gives longer and permanent sanctions. Moderator and administrator roles give no advantage in the game, and all their actions are logged.
 - Chat violations are sanctioned in steps: warning, then chat bans of 1 hour, 24 hours, 3 days, 7 days, 30 days, and permanently.
 - For cheating, bug exploitation, account trading, fraud or serious violations, our team may, without following the steps, remove unfairly gained resources and items, roll back progress, exclude you from ranking and event rewards, or suspend or permanently ban your account.
 - The reason for every sanction is sent to you by in-game mail. You can appeal through in-game support under the "Other" topic.
