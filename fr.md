@@ -1,6 +1,6 @@
 # Last Airport: Survival — Conditions d'utilisation
 
-**Date d'entrée en vigueur :** 21 décembre 2026
+**Date d'entrée en vigueur :** 23 décembre 2026
 
 Les présentes Conditions d'utilisation (« Conditions ») régissent l'utilisation du jeu mobile **Last Airport: Survival** développé par TuncerStudio (« nous ») (paquet Android `com.erenfrt.lastairport`), de ses serveurs, du chat et du support du jeu et de sa boutique en ligne (le « Service »). En téléchargeant le jeu, en créant un compte ou en utilisant le Service, vous acceptez ces Conditions et la [Politique de confidentialité](gizlilik.html). Si vous ne les acceptez pas, n'utilisez pas le Service.
 
@@ -34,7 +34,7 @@ Les présentes Conditions d'utilisation (« Conditions ») régissent l'utilisat
 - Les **abonnements**, s'ils sont proposés, se renouvellent automatiquement via Google Play à la fin de chaque période. Vous pouvez les résilier à tout moment dans Google Play ; vos avantages durent jusqu'à la fin de la période payée.
 - Les points VIP et certaines récompenses arrivent dans votre sac sous forme d'objets, et non directement sur votre compte.
 - Pour les produits à **récompenses aléatoires** (ex. coffres, roues, cadeaux à récompense aléatoire), les récompenses possibles et leurs probabilités sont affichées dans le jeu avant l'achat.
-- Chaque achat en argent réel est vérifié sur notre serveur et livré une seule fois. Si un achat payé n'a pas été livré, contactez le support du jeu dans « Problèmes de paiement » ; il sera livré après vérification.
+- Chaque achat en argent réel est vérifié sur notre serveur et livré une seule fois. Si un achat payé n'a pas été livré, contactez le support du jeu avec le sujet « Achats » ; il sera livré après vérification.
 - Vous pouvez consulter votre historique d'achats dans le jeu et utiliser un rappel de dépenses si vous le souhaitez.
 
 ## 5. Droit de rétractation et remboursements
@@ -51,7 +51,7 @@ Les présentes Conditions d'utilisation (« Conditions ») régissent l'utilisat
 En utilisant le Service, vous vous engagez à ne pas :
 
 - Utiliser de triches, bots, macros, autocliqueurs, clients modifiés ou tiers, accélérateurs de vitesse, renifleurs de paquets ou tout outil modifiant les données du jeu.
-- Exploiter sciemment des bugs. Si vous en trouvez un, signalez-le au support du jeu dans « Rapport de bug ».
+- Exploiter sciemment des bugs. Si vous en trouvez un, signalez-le au support du jeu avec le sujet « Bug ».
 - Tenter d'accéder sans autorisation à nos serveurs, perturber le Service ou en faire de l'ingénierie inverse (sauf si la loi l'autorise).
 - Accéder sans autorisation aux comptes d'autres joueurs, leur demander leurs codes ou données personnelles, ou faire du hameçonnage.
 - Faire du commerce en argent réel, comme acheter ou vendre des comptes, objets ou diamants, ou en faire la publicité ; acheter des diamants ou packs par des canaux non autorisés.
@@ -64,17 +64,17 @@ Les rangs d'alliance (R1–R5), la gestion d'alliance et les combats entre joueu
 
 ## 7. Modération et sanctions
 
-- Un filtre automatique de grossièretés et d'arnaques fonctionne dans le chat ; les mots détectés sont masqués et les numéros de téléphone, e-mails et liens externes sont bloqués.
-- Des **modérateurs bénévoles, qui sont des joueurs**, peuvent supprimer des messages et rendre muet un joueur pendant 1 heure, 24 heures ou 3 jours. Si 3 joueurs différents signalent le même joueur, celui-ci est automatiquement rendu muet 1 heure et soumis à examen.
+- Nous pouvons utiliser dans le chat des filtres automatiques qui masquent ou bloquent les grossièretés, numéros de téléphone, e-mails, liens externes et schémas d'arnaque.
+- Vous pouvez signaler des messages du chat et bloquer des joueurs (jusqu'à 200). Si 3 joueurs différents signalent le même joueur, celui-ci est automatiquement rendu muet 1 heure et les signalements sont transmis à notre équipe pour examen. Les messages signalés sont conservés jusqu'à la fin de l'examen. À l'avenir, des modérateurs bénévoles qui sont des joueurs pourront aussi supprimer des messages et appliquer de courtes mises en sourdine.
 - Les infractions au chat sont sanctionnées par paliers : avertissement, puis interdiction de chat de 1 heure, 24 heures, 3 jours, 7 jours, 30 jours et définitive.
 - En cas de triche, d'exploitation de bugs, de commerce de comptes, de fraude ou d'infraction grave, notre équipe peut, sans suivre les paliers, retirer les ressources et objets obtenus de façon déloyale, annuler une progression, vous exclure des récompenses de classements et d'événements, ou suspendre ou fermer définitivement votre compte.
-- Le motif de chaque sanction vous est indiqué. Vous pouvez la contester via le support du jeu dans « Contestation de sanction ».
+- Le motif de chaque sanction vous est envoyé par le courrier du jeu. Vous pouvez la contester via le support du jeu avec le sujet « Autre ».
 - Aucun remboursement n'est accordé pour les Objets virtuels ou achats perdus du fait de sanctions prises en application de ces Conditions (sauf si la loi l'impose).
 
 ## 8. Serveurs, transferts et fusions
 
 - Chaque personnage joue sur un serveur (monde). Un compte peut avoir au maximum 2 personnages sur le même serveur.
-- Les **transferts de serveur** ne sont ouverts que pendant les fenêtres annoncées, aux joueurs remplissant les conditions affichées dans le jeu et disposant des Billets de transfert nécessaires. Votre aéroport, vos héros, troupes, objets et votre niveau VIP sont transférés ; les points de classement, titres et l'appartenance à l'alliance sont réinitialisés, les chats d'alliance et de groupe sont fermés et les ressources dépassant votre limite de stockage sont perdues.
+- Les **transferts de serveur** ne sont ouverts que pendant les fenêtres annoncées, aux joueurs remplissant les conditions affichées dans le jeu et disposant des Billets de transfert nécessaires. Votre aéroport, vos héros, troupes, objets et votre niveau VIP sont transférés, et votre aéroport est placé à un endroit aléatoire du serveur cible ; les points de classement, titres et l'appartenance à l'alliance sont réinitialisés, et les chats d'alliance et de groupe sont fermés.
 - Nous pouvons **fusionner** des serveurs dont le nombre de joueurs actifs a baissé. Les fusions sont annoncées dans le jeu au moins 2 semaines à l'avance. Lors d'une fusion, les aéroports sont placés sur la nouvelle carte, les classements sont réinitialisés et un changement de nom gratuit est offert en cas de noms de joueur ou de tags d'alliance identiques.
 - Les règles de transfert et de fusion peuvent évoluer pour l'équilibre du jeu ; les règles en vigueur sont affichées dans le jeu.
 
@@ -86,7 +86,7 @@ Les rangs d'alliance (R1–R5), la gestion d'alliance et les combats entre joueu
 
 ## 10. Suppression du compte et résiliation
 
-- Vous pouvez demander la suppression de votre compte dans le jeu via **Paramètres > Centre utilisateur > Supprimer le compte**, ou par e-mail à **tuncerstudio@gmail.com** avec votre identifiant joueur. Après vérification et approbation par notre support, un **délai d'attente de 30 jours** commence, pendant lequel vous pouvez annuler la demande.
+- Vous pouvez demander la suppression de votre compte dans le jeu via **Profil > Compte > Supprimer le compte**, ou par e-mail à **tuncerstudio@gmail.com** avec votre identifiant joueur. Votre compte est supprimé **30 jours après** la vérification et l'approbation de la demande par notre support. D'ici là, avant ou après l'approbation, vous pouvez annuler la demande.
 - La suppression entraîne la perte définitive de tous les personnages, de la progression, des Objets virtuels, des diamants et du solde de Kanat Yıldızı, qui **ne sont pas remboursés**.
 - Vous pouvez cesser d'utiliser le Service à tout moment. En cas de violation de ces Conditions, nous pouvons suspendre ou fermer votre compte.
 
@@ -111,7 +111,7 @@ Vous pouvez importer une photo de profil depuis votre propre appareil. Votre pho
 - Ne peut contenir ni numéro de téléphone, ni adresse, ni e-mail, ni QR code, ni compte de réseau social, ni adresse web, ni publicité, ni commerce en argent réel (ex. vente de diamants ou de comptes).
 - Ne peut pas usurper l'identité de notre équipe, des modérateurs ou d'un autre joueur.
 
-Les photos peuvent être examinées automatiquement et/ou manuellement et signalées par les joueurs. Les photos non conformes sont supprimées sans préavis et votre compte revient à un avatar prédéfini. En cas d'infractions répétées ou graves, la possibilité d'importer des photos peut être suspendue temporairement ou définitivement et les sanctions de la section 7 peuvent s'appliquer. La conservation et la suppression de votre photo sont expliquées dans la [Politique de confidentialité](gizlilik.html).
+Une photo importée n'est visible que par vous jusqu'à ce que notre équipe l'examine et l'approuve ; ensuite, les autres joueurs peuvent la voir. Les photos peuvent être examinées automatiquement et/ou manuellement et signalées par les joueurs ; si plusieurs joueurs signalent une photo, elle est masquée jusqu'à un nouvel examen. Les photos non conformes sont supprimées sans préavis, votre compte revient à un avatar prédéfini et vous êtes prévenu par courrier. En cas d'infractions répétées ou graves, la possibilité d'importer des photos peut être suspendue temporairement ou définitivement et les sanctions de la section 7 peuvent s'appliquer. La conservation et la suppression de votre photo sont expliquées dans la [Politique de confidentialité](gizlilik.html).
 
 ## 14. Propriété intellectuelle
 
@@ -132,4 +132,4 @@ Ces Conditions sont régies par le droit de la République de Turquie. Si vous r
 ## 18. Contact
 
 TuncerStudio — **tuncerstudio@gmail.com**
-Support dans le jeu : **Paramètres > Centre utilisateur > Support**
+Support dans le jeu : le bouton **Support** en haut à droite de l'écran de démarrage ou dans votre Profil

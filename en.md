@@ -1,6 +1,6 @@
 # Last Airport: Survival — Terms of Service
 
-**Effective date:** December 21, 2026
+**Effective date:** December 23, 2026
 
 These Terms of Service ("Terms") govern your use of the **Last Airport: Survival** mobile game developed by TuncerStudio ("we", "us") (Android package `com.erenfrt.lastairport`), its game servers, in-game chat and support services, and its web store (the "Service"). By downloading the game, creating an account or using the Service, you accept these Terms and the [Privacy Policy](gizlilik.html). If you do not accept them, do not use the Service.
 
@@ -34,7 +34,7 @@ These Terms of Service ("Terms") govern your use of the **Last Airport: Survival
 - **Subscriptions**, where offered, renew automatically through Google Play at the end of each period. You can cancel at any time in Google Play; after cancelling, your benefits last until the end of the paid period.
 - VIP points and some rewards arrive in your bag as items, not directly on your account.
 - For products with **random rewards** (e.g. chests, wheels, gifts with random rewards), the possible rewards and their odds are shown in the game before purchase.
-- Every real-money purchase is verified on our server and delivered once. If a purchase was paid for but not delivered, contact us through in-game support under "Payment issues"; it will be delivered once verified.
+- Every real-money purchase is verified on our server and delivered once. If a purchase was paid for but not delivered, contact us through in-game support under the "Purchases" topic; it will be delivered once verified.
 - You can see your purchase history in the game and use a spending reminder if you wish.
 
 ## 5. Right of withdrawal and refunds
@@ -51,7 +51,7 @@ These Terms of Service ("Terms") govern your use of the **Last Airport: Survival
 When using the Service you agree not to:
 
 - Use cheats, bots, macros, auto-clickers, modified or third-party clients, speed hacks, packet sniffers or any tool that alters game data.
-- Knowingly exploit bugs. If you find a bug, report it through in-game support under "Bug report".
+- Knowingly exploit bugs. If you find a bug, report it through in-game support under the "Bug" topic.
 - Attempt unauthorised access to our servers, disrupt the Service, or reverse engineer it (except where the law allows).
 - Access other players' accounts without permission, ask for their login codes or personal information, or phish.
 - Trade for real money, such as buying or selling accounts, items or diamonds, or advertise such trades; buy diamonds or packs through unauthorised channels.
@@ -64,17 +64,17 @@ Alliance ranks (R1–R5), alliance management and battles between players are pa
 
 ## 7. Moderation and sanctions
 
-- An automatic profanity and scam filter runs in chat; caught words are hidden, and phone numbers, email addresses and external links are blocked.
-- **Volunteer player moderators** can delete messages and mute players for 1 hour, 24 hours or 3 days. If 3 different players report the same player, that player is automatically muted for 1 hour and sent for review.
+- We may use automatic filters in chat that hide or block profanity, phone numbers, email addresses, external links and scam patterns.
+- You can report chat messages and block players (up to 200). If 3 different players report the same player, that player is automatically muted for 1 hour and the reports go to our team for review. Reported messages are kept until the review is finished. In the future, volunteer player moderators may also be able to delete messages and give short mutes.
 - Chat violations are sanctioned in steps: warning, then chat bans of 1 hour, 24 hours, 3 days, 7 days, 30 days, and permanently.
 - For cheating, bug exploitation, account trading, fraud or serious violations, our team may, without following the steps, remove unfairly gained resources and items, roll back progress, exclude you from ranking and event rewards, or suspend or permanently ban your account.
-- The reason for every sanction is shown to you. You can appeal through in-game support under "Rule violation appeal".
+- The reason for every sanction is sent to you by in-game mail. You can appeal through in-game support under the "Other" topic.
 - No refunds are given for Virtual Items or purchases lost because of sanctions under these Terms (except where the law requires).
 
 ## 8. Servers, transfers and merges
 
 - Each character plays on one server (world). An account can have at most 2 characters on the same server.
-- **Server transfers** are open only during announced transfer windows, to players who meet the conditions shown in the game and hold the required Transfer Tickets. Your airport, heroes, troops, items and VIP level move with you; ranking points, titles and alliance membership are reset, alliance and group chats close, and resources above your storage limit are lost.
+- **Server transfers** are open only during announced transfer windows, to players who meet the conditions shown in the game and hold the required Transfer Tickets. Your airport, heroes, troops, items and VIP level move with you, and your airport is placed at a random spot on the target server; ranking points, titles and alliance membership are reset, and alliance and group chats close.
 - We may **merge** servers whose number of active players has dropped. Merges are announced in the game at least 2 weeks in advance. In a merge, airports are placed on the new map, rankings are reset, and a free rename is given for clashing player names and alliance tags.
 - Transfer and merge rules may change for game balance; the current rules are shown in the game.
 
@@ -86,7 +86,7 @@ Alliance ranks (R1–R5), alliance management and battles between players are pa
 
 ## 10. Account deletion and termination
 
-- You can request account deletion in the game under **Settings > User Center > Delete Account**, or by emailing **tuncerstudio@gmail.com** with your player ID. After our support team verifies and approves the request, a **30-day waiting period** begins, during which you can cancel the request.
+- You can request account deletion in the game under **Profile > Account > Delete account**, or by emailing **tuncerstudio@gmail.com** with your player ID. Your account is deleted **30 days after** our support team verifies and approves the request. Until then, before or after approval, you can cancel the request.
 - When an account is deleted, all its characters, progress, Virtual Items, diamonds and Wing Star balance are permanently lost and **are not refunded**.
 - You can stop using the Service at any time. If you breach these Terms, we may suspend or close your account.
 
@@ -111,7 +111,7 @@ You can upload a profile picture from your own device. Your profile picture is v
 - May not contain phone numbers, addresses, email addresses, QR codes, social media accounts, web addresses, advertising or real-money trading (e.g. selling diamonds or accounts).
 - May not impersonate our team, moderators or another player.
 
-Photos may be reviewed automatically and/or manually and can be reported by players. Photos that break these rules are removed without notice and your account is reset to a built-in avatar. For repeated or serious violations, your ability to upload photos may be suspended temporarily or permanently, and the sanctions in section 7 may apply. How your photo is stored and deleted is explained in the [Privacy Policy](gizlilik.html).
+A photo you upload is visible only to you until our team reviews and approves it; after approval other players can see it. Photos may be reviewed automatically and/or manually and can be reported by players; if several players report a photo, it is hidden until it is reviewed again. Photos that break these rules are removed without notice, your account is reset to a built-in avatar and you are notified by mail. For repeated or serious violations, your ability to upload photos may be suspended temporarily or permanently, and the sanctions in section 7 may apply. How your photo is stored and deleted is explained in the [Privacy Policy](gizlilik.html).
 
 ## 14. Intellectual property
 
@@ -132,4 +132,4 @@ These Terms are governed by the laws of the Republic of Türkiye. If you are a c
 ## 18. Contact
 
 TuncerStudio — **tuncerstudio@gmail.com**
-In-game support: **Settings > User Center > Support**
+In-game support: the **Support** button at the top right of the start screen or in your Profile

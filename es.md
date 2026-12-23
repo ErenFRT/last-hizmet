@@ -1,6 +1,6 @@
 # Last Airport: Survival — Términos del servicio
 
-**Fecha de entrada en vigor:** 21 de diciembre de 2026
+**Fecha de entrada en vigor:** 23 de diciembre de 2026
 
 Estos Términos del servicio («Términos») regulan el uso del juego móvil **Last Airport: Survival**, desarrollado por TuncerStudio («nosotros») (paquete de Android `com.erenfrt.lastairport`), sus servidores, el chat y el soporte del juego y su tienda web (el «Servicio»). Al descargar el juego, crear una cuenta o usar el Servicio, aceptas estos Términos y la [Política de privacidad](gizlilik.html). Si no los aceptas, no uses el Servicio.
 
@@ -34,7 +34,7 @@ Estos Términos del servicio («Términos») regulan el uso del juego móvil **L
 - Las **suscripciones**, si se ofrecen, se renuevan automáticamente en Google Play al final de cada periodo. Puedes cancelarlas cuando quieras en Google Play; tras cancelar, tus ventajas duran hasta el final del periodo pagado.
 - Los puntos VIP y algunas recompensas llegan a tu bolsa como objetos, no directamente a tu cuenta.
 - En los productos con **recompensas aleatorias** (p. ej., cofres, ruedas, regalos con recompensa aleatoria), las recompensas posibles y sus probabilidades se muestran en el juego antes de comprar.
-- Cada compra con dinero real se verifica en nuestro servidor y se entrega una sola vez. Si pagaste una compra que no recibiste, contacta con el soporte del juego en «Problemas de pago»; se entregará tras verificarla.
+- Cada compra con dinero real se verifica en nuestro servidor y se entrega una sola vez. Si pagaste una compra que no recibiste, contacta con el soporte del juego con el tema «Compras»; se entregará tras verificarla.
 - Puedes ver tu historial de compras en el juego y usar un recordatorio de gasto si lo deseas.
 
 ## 5. Derecho de desistimiento y reembolsos
@@ -51,7 +51,7 @@ Estos Términos del servicio («Términos») regulan el uso del juego móvil **L
 Al usar el Servicio te comprometes a no:
 
 - Usar trampas, bots, macros, autoclickers, clientes modificados o de terceros, aceleradores de velocidad, capturadores de paquetes ni herramientas que alteren datos del juego.
-- Aprovechar errores (bugs) a sabiendas. Si encuentras uno, infórmalo al soporte del juego en «Informe de error (BUG)».
+- Aprovechar errores (bugs) a sabiendas. Si encuentras uno, infórmalo al soporte del juego con el tema «Error».
 - Intentar acceder sin autorización a nuestros servidores, alterar el Servicio o hacer ingeniería inversa (salvo donde la ley lo permita).
 - Acceder sin permiso a cuentas de otros jugadores, pedirles códigos de acceso o datos personales, o hacer phishing.
 - Comerciar con dinero real, como comprar o vender cuentas, objetos o diamantes, o anunciarlo; comprar diamantes o paquetes por canales no autorizados.
@@ -64,17 +64,17 @@ Los rangos de alianza (R1–R5), la gestión de alianzas y las batallas entre ju
 
 ## 7. Moderación y sanciones
 
-- En el chat funciona un filtro automático de palabrotas y estafas; las palabras detectadas se ocultan y se bloquean teléfonos, correos y enlaces externos.
-- Los **moderadores voluntarios, que son jugadores**, pueden borrar mensajes y silenciar durante 1 hora, 24 horas o 3 días. Si 3 jugadores distintos denuncian al mismo jugador, este queda silenciado automáticamente 1 hora y pasa a revisión.
+- Podemos usar en el chat filtros automáticos que ocultan o bloquean palabrotas, teléfonos, correos, enlaces externos y patrones de estafa.
+- Puedes denunciar mensajes del chat y bloquear jugadores (hasta 200). Si 3 jugadores distintos denuncian al mismo jugador, este queda silenciado automáticamente 1 hora y las denuncias pasan a revisión de nuestro equipo. Los mensajes denunciados se guardan hasta que termine la revisión. En el futuro, moderadores voluntarios que son jugadores también podrán borrar mensajes y aplicar silencios breves.
 - Las infracciones de chat se sancionan por escalones: advertencia y prohibición de chat de 1 hora, 24 horas, 3 días, 7 días, 30 días y permanente.
 - En casos de trampas, uso de errores, comercio de cuentas, fraude o infracciones graves, nuestro equipo puede, sin seguir los escalones, retirar recursos y objetos obtenidos injustamente, revertir el progreso, excluirte de recompensas de clasificaciones y eventos, o suspender o cerrar definitivamente tu cuenta.
-- Siempre se te muestra el motivo de la sanción. Puedes recurrirla en el soporte del juego en «Apelación de infracción».
+- El motivo de cada sanción se te envía por el correo del juego. Puedes recurrirla en el soporte del juego con el tema «Otros».
 - No se reembolsan los Objetos virtuales ni las compras perdidos por sanciones conforme a estos Términos (salvo que la ley lo exija).
 
 ## 8. Servidores, transferencias y fusiones
 
 - Cada personaje juega en un servidor (mundo). Una cuenta puede tener como máximo 2 personajes en el mismo servidor.
-- Las **transferencias de servidor** solo están abiertas en las ventanas anunciadas, para jugadores que cumplan las condiciones mostradas en el juego y tengan los Billetes de transferencia necesarios. Se trasladan tu aeropuerto, héroes, tropas, objetos y nivel VIP; se reinician los puntos de clasificación, títulos y la pertenencia a la alianza, se cierran los chats de alianza y grupo y se pierden los recursos que superen tu límite de almacén.
+- Las **transferencias de servidor** solo están abiertas en las ventanas anunciadas, para jugadores que cumplan las condiciones mostradas en el juego y tengan los Billetes de transferencia necesarios. Se trasladan tu aeropuerto, héroes, tropas, objetos y nivel VIP, y tu aeropuerto se coloca en un lugar aleatorio del servidor de destino; se reinician los puntos de clasificación, títulos y la pertenencia a la alianza, y se cierran los chats de alianza y grupo.
 - Podemos **fusionar** servidores cuyo número de jugadores activos haya bajado. Las fusiones se anuncian en el juego con al menos 2 semanas de antelación. En una fusión, los aeropuertos se colocan en el nuevo mapa, se reinician las clasificaciones y se da un cambio de nombre gratuito si coinciden nombres de jugador o etiquetas de alianza.
 - Las reglas de transferencia y fusión pueden cambiar por equilibrio del juego; las vigentes se muestran en el juego.
 
@@ -86,7 +86,7 @@ Los rangos de alianza (R1–R5), la gestión de alianzas y las batallas entre ju
 
 ## 10. Eliminación de la cuenta y terminación
 
-- Puedes solicitar la eliminación de tu cuenta en el juego en **Ajustes > Centro de usuario > Eliminar cuenta**, o por correo a **tuncerstudio@gmail.com** con tu ID de jugador. Cuando nuestro soporte verifique y apruebe la solicitud, empieza un **periodo de espera de 30 días** en el que puedes cancelarla.
+- Puedes solicitar la eliminación de tu cuenta en el juego en **Perfil > Cuenta > Eliminar cuenta**, o por correo a **tuncerstudio@gmail.com** con tu ID de jugador. Tu cuenta se elimina **30 días después** de que nuestro soporte verifique y apruebe la solicitud. Hasta entonces, antes o después de la aprobación, puedes cancelarla.
 - Al eliminar la cuenta se pierden para siempre todos sus personajes, progreso, Objetos virtuales, diamantes y saldo de Kanat Yıldızı, que **no se reembolsan**.
 - Puedes dejar de usar el Servicio cuando quieras. Si incumples estos Términos, podemos suspender o cerrar tu cuenta.
 
@@ -111,7 +111,7 @@ Puedes subir una foto de perfil desde tu propio dispositivo. Tu foto de perfil e
 - No puede contener teléfonos, direcciones, correos, códigos QR, cuentas de redes sociales, direcciones web, publicidad ni comercio con dinero real (p. ej., venta de diamantes o cuentas).
 - No puede suplantar a nuestro equipo, a moderadores ni a otro jugador.
 
-Las fotos pueden revisarse de forma automática y/o manual y los jugadores pueden denunciarlas. Las fotos que incumplan estas normas se eliminan sin aviso y tu cuenta vuelve a un avatar predeterminado. En caso de infracciones repetidas o graves, puede suspenderse temporal o definitivamente tu posibilidad de subir fotos y aplicarse las sanciones de la sección 7. Cómo se guarda y elimina tu foto se explica en la [Política de privacidad](gizlilik.html).
+La foto que subas solo la ves tú hasta que nuestro equipo la revise y apruebe; después la verán otros jugadores. Las fotos pueden revisarse de forma automática y/o manual y los jugadores pueden denunciarlas; si varios jugadores denuncian una foto, se oculta hasta revisarla de nuevo. Las fotos que incumplan estas normas se eliminan sin aviso, tu cuenta vuelve a un avatar predeterminado y se te avisa por correo. En caso de infracciones repetidas o graves, puede suspenderse temporal o definitivamente tu posibilidad de subir fotos y aplicarse las sanciones de la sección 7. Cómo se guarda y elimina tu foto se explica en la [Política de privacidad](gizlilik.html).
 
 ## 14. Propiedad intelectual
 
@@ -132,4 +132,4 @@ Estos Términos se rigen por las leyes de la República de Turquía. Si vives en
 ## 18. Contacto
 
 TuncerStudio — **tuncerstudio@gmail.com**
-Soporte en el juego: **Ajustes > Centro de usuario > Soporte**
+Soporte en el juego: el botón **Soporte** arriba a la derecha de la pantalla de inicio o en tu Perfil

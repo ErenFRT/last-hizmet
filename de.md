@@ -1,6 +1,6 @@
 # Last Airport: Survival — Nutzungsbedingungen
 
-**Gültig ab:** 21. Dezember 2026
+**Gültig ab:** 23. Dezember 2026
 
 Diese Nutzungsbedingungen („Bedingungen“) regeln die Nutzung des von TuncerStudio („wir“, „uns“) entwickelten Mobilspiels **Last Airport: Survival** (Android-Paket `com.erenfrt.lastairport`), seiner Spielserver, des Chats und Supports im Spiel sowie des Webshops (der „Dienst“). Mit dem Herunterladen des Spiels, dem Anlegen eines Kontos oder der Nutzung des Dienstes akzeptieren Sie diese Bedingungen und die [Datenschutzerklärung](gizlilik.html). Wenn Sie nicht einverstanden sind, nutzen Sie den Dienst nicht.
 
@@ -34,7 +34,7 @@ Diese Nutzungsbedingungen („Bedingungen“) regeln die Nutzung des von TuncerS
 - **Abonnements**, sofern angeboten, verlängern sich über Google Play automatisch am Ende jedes Zeitraums. Sie können jederzeit in Google Play kündigen; Ihre Vorteile bleiben bis zum Ende des bezahlten Zeitraums bestehen.
 - VIP-Punkte und manche Belohnungen kommen als Gegenstände in Ihre Tasche, nicht direkt auf Ihr Konto.
 - Bei Produkten mit **Zufallsbelohnungen** (z. B. Truhen, Glücksräder, Geschenke mit Zufallsbelohnung) werden die möglichen Belohnungen und ihre Wahrscheinlichkeiten vor dem Kauf im Spiel angezeigt.
-- Jeder Echtgeldkauf wird auf unserem Server geprüft und einmal ausgeliefert. Wurde ein bezahlter Kauf nicht ausgeliefert, kontaktieren Sie den Support im Spiel unter „Zahlungsprobleme“; nach Prüfung wird er ausgeliefert.
+- Jeder Echtgeldkauf wird auf unserem Server geprüft und einmal ausgeliefert. Wurde ein bezahlter Kauf nicht ausgeliefert, kontaktieren Sie den Support im Spiel mit dem Thema „Käufe“; nach Prüfung wird er ausgeliefert.
 - Sie können Ihren Kaufverlauf im Spiel einsehen und auf Wunsch eine Ausgabenerinnerung nutzen.
 
 ## 5. Widerrufsrecht und Erstattungen
@@ -51,7 +51,7 @@ Diese Nutzungsbedingungen („Bedingungen“) regeln die Nutzung des von TuncerS
 Bei der Nutzung des Dienstes verpflichten Sie sich, Folgendes zu unterlassen:
 
 - Cheats, Bots, Makros, Autoklicker, veränderte oder Drittanbieter-Clients, Speedhacks, Paket-Sniffer oder andere Werkzeuge, die Spieldaten verändern.
-- Fehler (Bugs) wissentlich auszunutzen. Melden Sie gefundene Fehler über den Support unter „Fehlermeldung (BUG)“.
+- Fehler (Bugs) wissentlich auszunutzen. Melden Sie gefundene Fehler über den Support im Spiel mit dem Thema „Fehler“.
 - Unbefugten Zugriff auf unsere Server zu versuchen, den Dienst zu stören oder ihn zurückzuentwickeln (außer soweit gesetzlich erlaubt).
 - Ohne Erlaubnis auf Konten anderer Spieler zuzugreifen, nach deren Anmeldecodes oder persönlichen Daten zu fragen oder Phishing zu betreiben.
 - Echtgeldhandel wie Kauf oder Verkauf von Konten, Gegenständen oder Diamanten zu betreiben oder dafür zu werben; Diamanten oder Pakete über nicht autorisierte Kanäle zu kaufen.
@@ -64,17 +64,17 @@ Allianzränge (R1–R5), Allianzverwaltung und Kämpfe zwischen Spielern sind Te
 
 ## 7. Moderation und Sanktionen
 
-- Im Chat läuft ein automatischer Schimpfwort- und Betrugsfilter; erkannte Wörter werden ausgeblendet, Telefonnummern, E-Mail-Adressen und externe Links werden blockiert.
-- **Ehrenamtliche Spieler-Moderatoren** können Nachrichten löschen und Spieler für 1 Stunde, 24 Stunden oder 3 Tage stummschalten. Melden 3 verschiedene Spieler denselben Spieler, wird dieser automatisch 1 Stunde stummgeschaltet und zur Prüfung weitergeleitet.
+- Wir können im Chat automatische Filter einsetzen, die Schimpfwörter, Telefonnummern, E-Mail-Adressen, externe Links und Betrugsmuster ausblenden oder blockieren.
+- Sie können Chatnachrichten melden und Spieler blockieren (bis zu 200). Melden 3 verschiedene Spieler denselben Spieler, wird dieser automatisch 1 Stunde stummgeschaltet und die Meldungen gehen zur Prüfung an unser Team. Gemeldete Nachrichten werden bis zum Abschluss der Prüfung aufbewahrt. Künftig können auch ehrenamtliche Spieler-Moderatoren Nachrichten löschen und kurze Stummschaltungen vergeben.
 - Chat-Verstöße werden stufenweise sanktioniert: Verwarnung, dann Chat-Sperre für 1 Stunde, 24 Stunden, 3 Tage, 7 Tage, 30 Tage und dauerhaft.
 - Bei Cheats, Ausnutzung von Fehlern, Kontohandel, Betrug oder schweren Verstößen kann unser Team ohne Stufenfolge unrechtmäßig erlangte Ressourcen und Gegenstände entfernen, Fortschritt zurücksetzen, Sie von Ranglisten- und Eventbelohnungen ausschließen oder Ihr Konto vorübergehend sperren oder dauerhaft schließen.
-- Der Grund jeder Sanktion wird Ihnen angezeigt. Sie können über den Support unter „Einspruch gegen Regelverstoß“ Einspruch einlegen.
+- Der Grund jeder Sanktion wird Ihnen per Spielpost mitgeteilt. Sie können über den Support im Spiel mit dem Thema „Sonstiges“ Einspruch einlegen.
 - Für Virtuelle Gegenstände oder Käufe, die durch Sanktionen nach diesen Bedingungen verloren gehen, erfolgt keine Erstattung (außer soweit gesetzlich vorgeschrieben).
 
 ## 8. Server, Transfers und Zusammenlegungen
 
 - Jeder Charakter spielt auf einem Server (Welt). Ein Konto kann höchstens 2 Charaktere auf demselben Server haben.
-- **Servertransfers** sind nur in angekündigten Transferfenstern für Spieler möglich, die die im Spiel angezeigten Bedingungen erfüllen und die nötigen Transfertickets besitzen. Flughafen, Helden, Truppen, Gegenstände und VIP-Stufe werden übertragen; Ranglistenpunkte, Titel und Allianzmitgliedschaft werden zurückgesetzt, Allianz- und Gruppenchats geschlossen, und Ressourcen über Ihrem Lagerlimit gehen verloren.
+- **Servertransfers** sind nur in angekündigten Transferfenstern für Spieler möglich, die die im Spiel angezeigten Bedingungen erfüllen und die nötigen Transfertickets besitzen. Flughafen, Helden, Truppen, Gegenstände und VIP-Stufe werden übertragen, und Ihr Flughafen wird an einer zufälligen Stelle des Zielservers platziert; Ranglistenpunkte, Titel und Allianzmitgliedschaft werden zurückgesetzt, Allianz- und Gruppenchats geschlossen.
 - Wir können Server mit gesunkener Zahl aktiver Spieler **zusammenlegen**. Zusammenlegungen werden mindestens 2 Wochen vorher im Spiel angekündigt. Dabei werden Flughäfen auf der neuen Karte platziert, Ranglisten zurückgesetzt und bei doppelten Spielernamen und Allianzkürzeln eine kostenlose Umbenennung gewährt.
 - Transfer- und Zusammenlegungsregeln können sich zur Spielbalance ändern; die aktuellen Regeln werden im Spiel angezeigt.
 
@@ -86,7 +86,7 @@ Allianzränge (R1–R5), Allianzverwaltung und Kämpfe zwischen Spielern sind Te
 
 ## 10. Kontolöschung und Kündigung
 
-- Sie können die Kontolöschung im Spiel unter **Einstellungen > Nutzerzentrum > Konto löschen** oder per E-Mail mit Ihrer Spieler-ID an **tuncerstudio@gmail.com** beantragen. Nach Prüfung und Bestätigung durch unser Support-Team beginnt eine **Wartezeit von 30 Tagen**, in der Sie den Antrag zurückziehen können.
+- Sie können die Kontolöschung im Spiel unter **Profil > Konto > Konto löschen** oder per E-Mail mit Ihrer Spieler-ID an **tuncerstudio@gmail.com** beantragen. Ihr Konto wird **30 Tage nachdem** unser Support-Team den Antrag geprüft und bestätigt hat gelöscht. Bis dahin können Sie den Antrag vor oder nach der Bestätigung zurückziehen.
 - Bei der Löschung gehen alle Charaktere, Fortschritte, Virtuellen Gegenstände, Diamanten und das Kanat-Yıldızı-Guthaben dauerhaft verloren und **werden nicht erstattet**.
 - Sie können die Nutzung jederzeit beenden. Bei Verstößen gegen diese Bedingungen können wir Ihr Konto sperren oder schließen.
 
@@ -111,7 +111,7 @@ Sie können ein Profilbild von Ihrem eigenen Gerät hochladen. Ihr Profilbild is
 - Darf keine Telefonnummern, Adressen, E-Mail-Adressen, QR-Codes, Social-Media-Konten, Webadressen, Werbung oder Echtgeldhandel (z. B. Verkauf von Diamanten oder Konten) enthalten.
 - Darf sich nicht als unser Team, Moderatoren oder andere Spieler ausgeben.
 
-Fotos können automatisch und/oder manuell geprüft und von Spielern gemeldet werden. Regelwidrige Fotos werden ohne Ankündigung entfernt und Ihr Konto auf einen vorgegebenen Avatar zurückgesetzt. Bei wiederholten oder schweren Verstößen kann das Hochladen von Fotos vorübergehend oder dauerhaft gesperrt werden, und die Sanktionen aus Abschnitt 7 können gelten. Wie Ihr Foto gespeichert und gelöscht wird, erklärt die [Datenschutzerklärung](gizlilik.html).
+Ein hochgeladenes Foto ist nur für Sie sichtbar, bis unser Team es geprüft und freigegeben hat; danach sehen es andere Spieler. Fotos können automatisch und/oder manuell geprüft und von Spielern gemeldet werden; melden mehrere Spieler ein Foto, wird es bis zur erneuten Prüfung ausgeblendet. Regelwidrige Fotos werden ohne Ankündigung entfernt, Ihr Konto wird auf einen vorgegebenen Avatar zurückgesetzt und Sie werden per Post informiert. Bei wiederholten oder schweren Verstößen kann das Hochladen von Fotos vorübergehend oder dauerhaft gesperrt werden, und die Sanktionen aus Abschnitt 7 können gelten. Wie Ihr Foto gespeichert und gelöscht wird, erklärt die [Datenschutzerklärung](gizlilik.html).
 
 ## 14. Geistiges Eigentum
 
@@ -132,4 +132,4 @@ Diese Bedingungen unterliegen dem Recht der Republik Türkei. Wenn Sie in der Eu
 ## 18. Kontakt
 
 TuncerStudio — **tuncerstudio@gmail.com**
-Support im Spiel: **Einstellungen > Nutzerzentrum > Support**
+Support im Spiel: die Schaltfläche **Support** oben rechts auf dem Startbildschirm oder im Profil

@@ -1,6 +1,6 @@
 # Last Airport: Survival — Hizmet Şartları
 
-**Yürürlük tarihi:** 21 Aralık 2026
+**Yürürlük tarihi:** 23 Aralık 2026
 
 Bu Hizmet Şartları ("Şartlar"), TuncerStudio ("biz") tarafından geliştirilen **Last Airport: Survival** mobil oyununun (Android paket adı `com.erenfrt.lastairport`), oyun sunucularının, oyun içi sohbet ve destek hizmetlerinin ve oyunun web mağazasının ("Hizmet") kullanımını düzenler. Oyunu indirerek, hesap oluşturarak veya Hizmeti kullanarak bu Şartları ve [Gizlilik Politikası](gizlilik.html)'nı kabul etmiş olursunuz. Kabul etmiyorsanız Hizmeti kullanmayın.
 
@@ -34,7 +34,7 @@ Bu Hizmet Şartları ("Şartlar"), TuncerStudio ("biz") tarafından geliştirile
 - **Abonelikler** satılıyorsa Google Play üzerinden her dönem sonunda otomatik yenilenir. Aboneliği Google Play'den istediğiniz zaman iptal edebilirsiniz; iptal ettiğinizde haklarınız ödenmiş dönemin sonuna kadar sürer.
 - VIP puanları ve bazı ödüller hesabınıza doğrudan değil, çantanıza eşya olarak gelir.
 - **Rastgele ödüller** (ör. sandıklar, çarklar, rastgele ödüllü hediyeler) içeren ürünlerde olası ödüller ve olasılıkları satın almadan önce oyunda gösterilir.
-- Gerçek parayla yapılan her satın alma sunucumuzda doğrulanır ve bir kez teslim edilir. Ödemesi alınmış ancak teslim edilmemiş bir satın alma olursa oyun içi destekten "Ödeme sorunları" kategorisiyle bize ulaşın; doğrulandıktan sonra teslim edilir.
+- Gerçek parayla yapılan her satın alma sunucumuzda doğrulanır ve bir kez teslim edilir. Ödemesi alınmış ancak teslim edilmemiş bir satın alma olursa oyun içi destekten "Satın alma" konusuyla bize ulaşın; doğrulandıktan sonra teslim edilir.
 - Satın alma geçmişinizi oyunda görebilir, isterseniz harcama hatırlatıcısı kullanabilirsiniz.
 
 ## 5. Cayma hakkı ve iadeler
@@ -51,7 +51,7 @@ Bu Hizmet Şartları ("Şartlar"), TuncerStudio ("biz") tarafından geliştirile
 Hizmeti kullanırken şunları yapmamayı kabul edersiniz:
 
 - Hile, bot, makro, otomatik tıklayıcı, değiştirilmiş veya üçüncü taraf istemci, hız değiştirici, paket yakalama veya oyun verisini değiştiren herhangi bir araç kullanmak.
-- Oyundaki hataları (bug) bilerek istismar etmek. Bir hata bulursanız oyun içi destekten "Hata (BUG) bildirimi" ile bildirin.
+- Oyundaki hataları (bug) bilerek istismar etmek. Bir hata bulursanız oyun içi destekten "Hata" konusuyla bildirin.
 - Sunucularımıza yetkisiz erişmeye çalışmak, Hizmetin işleyişini bozmak, tersine mühendislik yapmak (kanunun izin verdiği haller hariç).
 - Başka oyuncuların hesaplarına izinsiz erişmek, giriş kodlarını veya kişisel bilgilerini istemek ya da oltalama yapmak.
 - Hesap, eşya veya elmas alım satımı gibi gerçek para karşılığı ticaret yapmak ya da bunun reklamını yapmak; yetkisiz yollardan elmas veya paket satın almak.
@@ -64,17 +64,17 @@ Hizmeti kullanırken şunları yapmamayı kabul edersiniz:
 
 ## 7. Moderasyon ve yaptırımlar
 
-- Sohbette otomatik bir küfür ve dolandırıcılık filtresi çalışır; yakalanan kelimeler gizlenir, telefon, e-posta ve dış bağlantılar engellenir.
-- **Gönüllü oyuncu moderatörler** mesaj silebilir ve 1 saat, 24 saat veya 3 gün susturma uygulayabilir. Aynı oyuncuyu 3 farklı oyuncu şikâyet ederse oyuncu otomatik olarak 1 saat susturulur ve incelemeye alınır.
+- Sohbette küfür, telefon, e-posta, dış bağlantı ve dolandırıcılık kalıplarını gizleyen veya engelleyen otomatik filtreler kullanabiliriz.
+- Sohbet mesajlarını şikâyet edebilir, oyuncuları engelleyebilirsiniz (en fazla 200 oyuncu). Aynı oyuncuyu 3 farklı oyuncu şikâyet ederse oyuncu otomatik olarak 1 saat susturulur ve şikâyetler ekibimizin incelemesine düşer. Şikâyet edilen mesajlar inceleme bitene kadar saklanır. İleride gönüllü oyuncu moderatörler de mesaj silme ve kısa süreli susturma yetkisi alabilir.
 - Sohbet ihlallerinde kademeli yaptırım uygulanır: uyarı, 1 saat, 24 saat, 3 gün, 7 gün, 30 gün ve kalıcı sohbet yasağı.
 - Hile, hata istismarı, hesap ticareti, dolandırıcılık veya ağır ihlallerde ekibimiz, kademe beklemeden; haksız kazanılan kaynak ve eşyaları geri alma, ilerlemeyi geri sarma, sıralama ve etkinlik ödüllerinden çıkarma, geçici veya kalıcı hesap uzaklaştırması uygulayabilir.
-- Her yaptırımın nedeni size gösterilir. Yaptırıma oyun içi destekten "Kural ihlali itirazı" kategorisiyle itiraz edebilirsiniz.
+- Her yaptırımın nedeni size oyun içi posta ile bildirilir. Yaptırıma oyun içi destekten "Diğer" konusuyla itiraz edebilirsiniz.
 - Bu Şartlar nedeniyle uygulanan yaptırımlarda, kaybedilen Sanal Eşyalar veya satın almalar için iade yapılmaz (kanunun zorunlu kıldığı haller hariç).
 
 ## 8. Sunucular, transfer ve birleştirme
 
 - Her karakter bir sunucuda (dünyada) oynar. Bir hesapla aynı sunucuda en fazla 2 karakter açılabilir.
-- **Sunucu transferi** yalnızca duyurulan transfer pencerelerinde, oyunda gösterilen şartları sağlayan ve gerekli Transfer Biletine sahip oyunculara açıktır. Transferde havalimanınız, kahramanlarınız, birlikleriniz, eşyalarınız ve VIP seviyeniz taşınır; sıralama puanları, unvanlar ve ittifak üyeliği sıfırlanır, ittifak ve grup sohbetleri kapanır, depo sınırını aşan kaynaklar kaybolur.
+- **Sunucu transferi** yalnızca duyurulan transfer pencerelerinde, oyunda gösterilen şartları sağlayan ve gerekli Transfer Biletine sahip oyunculara açıktır. Transferde havalimanınız, kahramanlarınız, birlikleriniz, eşyalarınız ve VIP seviyeniz taşınır ve havalimanınız hedef sunucuda rastgele bir yere yerleşir; sıralama puanları, unvanlar ve ittifak üyeliği sıfırlanır, ittifak ve grup sohbetleri kapanır.
 - Aktif oyuncu sayısı düşen sunucuları **birleştirebiliriz**. Birleştirme en az 2 hafta önceden oyun içinde duyurulur. Birleştirmede havalimanları yeni haritaya yerleştirilir, sıralamalar sıfırlanır, çakışan oyuncu adları ve ittifak etiketleri için ücretsiz değiştirme hakkı verilir.
 - Transfer ve birleştirme kuralları, oyun dengesi için değişebilir; güncel kurallar oyunda gösterilir.
 
@@ -86,7 +86,7 @@ Hizmeti kullanırken şunları yapmamayı kabul edersiniz:
 
 ## 10. Hesap silme ve fesih
 
-- Hesap silme talebini oyun içinde **Ayarlar > Kullanıcı Merkezi > Hesap Silme** bölümünden veya **tuncerstudio@gmail.com** adresine oyuncu kimliğinizle e-posta göndererek iletebilirsiniz. Talep destek ekibimizce doğrulanıp onaylandıktan sonra **30 günlük bekleme süresi** başlar; bu sürede talebinizi iptal edebilirsiniz.
+- Hesap silme talebini oyun içinde **Profil > Hesap > Hesabı sil** bölümünden veya **tuncerstudio@gmail.com** adresine oyuncu kimliğinizle e-posta göndererek iletebilirsiniz. Talep destek ekibimizce doğrulanıp onaylandıktan **30 gün sonra** hesabınız silinir. Bu süre dolana kadar, onaydan önce veya sonra talebinizi iptal edebilirsiniz.
 - Hesap silindiğinde hesaptaki tüm karakterler, ilerleme, Sanal Eşyalar, elmaslar ve Kanat Yıldızı bakiyesi kalıcı olarak kaybolur ve **iade edilmez**.
 - Hizmeti istediğiniz zaman kullanmayı bırakabilirsiniz. Bu Şartları ihlal etmeniz halinde hesabınızı askıya alabilir veya kapatabiliriz.
 
@@ -111,7 +111,7 @@ Oyunda kendi cihazınızdan profil fotoğrafı yükleyebilirsiniz. Profil fotoğ
 - Telefon numarası, adres, e-posta, QR kod, sosyal medya hesabı, web adresi, reklam veya gerçek para ticareti (ör. elmas/hesap satışı) içeremez.
 - Ekibimizi, moderatörleri veya başka bir oyuncuyu taklit edemez.
 
-Fotoğraflar otomatik ve/veya manuel olarak denetlenebilir ve oyuncular tarafından şikâyet edilebilir. Kurallara aykırı fotoğraflar bildirimsiz kaldırılır ve hesabınız hazır avatara döndürülür. Tekrarlayan veya ağır ihlallerde fotoğraf yükleme hakkınız geçici veya kalıcı olarak kapatılabilir ve 7. bölümdeki yaptırımlar uygulanabilir. Fotoğrafınızın nasıl saklandığı ve silindiği [Gizlilik Politikası](gizlilik.html)'nda açıklanmıştır.
+Yüklediğiniz fotoğraf, ekibimiz inceleyip onaylayana kadar yalnızca size görünür; onaydan sonra diğer oyunculara görünür. Fotoğraflar otomatik ve/veya manuel olarak denetlenebilir ve oyuncular tarafından şikâyet edilebilir; birden fazla oyuncu şikâyet ederse fotoğraf yeniden incelenene kadar gizlenir. Kurallara aykırı fotoğraflar bildirimsiz kaldırılır, hesabınız hazır avatara döndürülür ve size posta ile bildirilir. Tekrarlayan veya ağır ihlallerde fotoğraf yükleme hakkınız geçici veya kalıcı olarak kapatılabilir ve 7. bölümdeki yaptırımlar uygulanabilir. Fotoğrafınızın nasıl saklandığı ve silindiği [Gizlilik Politikası](gizlilik.html)'nda açıklanmıştır.
 
 ## 14. Fikri mülkiyet
 
@@ -132,4 +132,4 @@ Bu Şartlar Türkiye Cumhuriyeti hukukuna tabidir. Tüketici iseniz, parasal sı
 ## 18. İletişim
 
 TuncerStudio — **tuncerstudio@gmail.com**
-Oyun içi destek: **Ayarlar > Kullanıcı Merkezi > Destek**
+Oyun içi destek: açılış ekranının sağ üstündeki veya Profil'deki **Destek** düğmesi
